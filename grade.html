@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="h-screen select-none overflow-y-scroll no-scrollbar">
+    <div class="flex">
+      <!-- Sidebar -->
+      <aside
+        id="sidebar"
+        class="hidden sm:flex w-[70%] sm:w-[20%] flex-col gap-6 leading-8 mt-1 py-6 px-5 h-screen bg-white fixed sm:static z-50"
+      >
+        <h1 class="text-4xl text-left pl-3 text-green-800 font-[pacifico]">
+          TrackAdemic
+        </h1>
+        <div class="flex flex-col gap-14 mt-3">
+          <a
+            href="../admin/admin-dashboard.html"
+            class="text-xl flex gap-6 px-4"
+          >
+            <img
+              src="../../assets/images/solar_home-linear.png"
+              alt=""
+            />Dashboard</a
+          >
+          <a href="./attendance.html" class="text-xl flex gap-6 px-4" ><img src="../../assets/images/attendance.svg"  alt=""/>Attendance</a>
+
+          <a href="./grade.html" class="flex gap-6 px-4 rounded-md py-3 text-xl bg-blue-900 text-white hover:bg-blue-800 max-w-lg">
+            <img src="../../assets/images/grade icon white.svg" alt="" />
+            Grade</a
+          >
+         
+          <a
+            href="./report.html"
+            class="text-xl flex gap-6 px-4"
+          >
+            <img src="../../assets/images/report.svg" />
+            Report</a>
+        </div>
+      </aside>
+
+      <main class="flex-1 py-2 space-x-3">
+        <div
+          class="flex sm:justify-end justify-between items-center px-4 sm:px-6"
+        >
+          <button id="menuBtn" class="sm:hidden p-2">
+            <svg
+              class="w-8 h-8 text-gray-800"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+
+          <h1
+            id="addTeacherBtn"
+            class="text-2xl sm:text-3xl text-[#07514B] font-[pacifico] sm:hidden"
+          >
+            TrackAdemia
+          </h1>
+
+          <button
+            class="flex items-center gap-2 sm:gap-4 py-2 px-3 sm:px-4 rounded-full bg-gray-300 text-black ml-auto"
+          >
+            <img
+              src="../../assets/images/Ellipse 4.png"
+              alt="Profile"
+              class="w-8 h-8 sm:w-10 sm:h-10 rounded-full"
+            />
+            <div class="xs:block text-sm sm:text-base leading-tight">
+              <p>Agnes</p>
+              <p class="text-gray-700">Admin</p>
+            </div>
+            <svg
+              class="w-4 h-4 sm:w-5 sm:h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M19 9l-7 7-7-7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="bg-gray-100 box-border rounded-2xl h-screen px-4 sm:px-12 mt-3 py-6">
+          <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
+                <div>
+                    <h3 class="font-bold text-xl sm:text-3xl">
+                        Grades
+                    </h3>
+                    <p class="text-sm sm:text-xl">
+                        Enter your class grade here 
+                    </p>
+                </div>
+          </div>
+
+          <div class="mt-6 overflow-x-auto rounded-[20px] bg-gray-100">
+            <div class="w-full grid grid-cols-2 mx-auto bg-gray-100 p- rounded-2xl shadow-sm">
+              <!-- Title -->
+              <div class="mb-5 grid mt-2">
+                <label for="" class="text-[20px] pl-2">Class</label>
+                <select
+                  name="class"
+                  id="select-class"
+                  class="w-[80%] rounded-lg border border-gray-200 bg-white px-4 py-4 mt-3 text-gray-700 focus:outline-none "
+                >
+                  <option>Select Class</option>
+                  <option>JSS1</option>
+                  <option>JSS2</option>
+                  <option>SSS1</option>
+                </select>
+              </div>
+
+              <div class="mb-5 grid mt-2">
+                <label for="" class="text-[20px] pl-2">Subject</label>
+                <select
+                  name="class"
+                  id="select-class"
+                  class="w-[80%] rounded-lg border border-gray-200 bg-white px-4 py-4 mt-3 text-gray-700 focus:outline-none"
+                >
+                  <option>Select Subject</option>
+                  <option>Mathematics</option>
+                  <option>English</option>
+                  <option>Basic Science</option>
+                  <option>Home Economics</option>
+                  <option>Physical and Health Education</option>
+                </select>
+              </div>
+
+              <div class="mb-5 grid mt-2">
+                <label for="" class="text-[20px] pl-2">Assessment</label>
+                <select
+                  name="class"
+                  id="select-class"
+                  class="w-[80%] rounded-lg border border-gray-200 bg-white px-4 py-4 mt-2 text-gray-700 focus:outline-none "
+                >
+                  <option>Select Assessment</option>
+                  <option>Mid-Term test</option>
+                  <option>Assignment</option>
+                  <option>Exam</option>
+                </select>
+              </div>
+              <div class=" mb-6 mt-12">
+                <button
+                  id="Save"
+                  type="submit"
+                  class="w-[30%] bg-blue-900 text-white text-xl py-3 rounded-[20px] hover:bg-blue-800 transition">
+                   Add/edit grades
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Table -->
+          <div class="mt-6 overflow-x-auto rounded-[20px] px-4 bg-white">
+                <table class="min-w-full divide-y divide-gray-900 text-xl">
+                    <thead class="bg-white">
+                        <tr class="sm:h-[60px]">
+                        <th class="px-3 py-2 text-center font text-gray-600 font-[Poppins] sm:text-[20px]">
+                            #
+                        </th>
+                        <th
+                            class="pl-20 text-left py-2 text-gray-600 font-[Poppins] sm:text-[20px]"
+                        >
+                            Student
+                        </th>
+                        <th
+                            class="px-3 py-2 text-center font-semibold text-gray-900 font-[Poppins] sm:text-[20px]"
+                        >
+                            Score
+                        </th>
+                        <th
+                            class="px-3 py-2 text-right font-semibold text-gray-900 font-[Poppins] sm:text-[20px]"
+                        >
+                            Max
+                        </th>
+                        <th
+                            class="px-3 py-2 text-center  font-semibold text-gray-900 font-[Poppins] sm:text-[20px]"
+                        >
+                            Remarks
+                        </th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-900">
+                        <tr>
+                            <td class="px-3 py-2 text-center">1</td>
+                            <td class="py-2 pl-20">Okoro Chinedu</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-2 py-1 rounded sm:w-[100px] sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-left text-l">90</button>
+                            </td>
+                            <td class="px-3 py-2 text-right">100</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-5  py-1 rounded sm:w-[240px] sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-left text-l">Excellent</button>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td class="px-3 py-2 text-center">2</td>
+                            <td class="pl-20 py-2">Fatima Bello</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-2  py-1 rounded sm:w-[100px] text-left sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-l">78</button>
+                            </td>
+                            <td class="px-3 py-2 text-right ">100</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-5  py-1 rounded sm:w-[240px] sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-left text-l">Good</button>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td class="px-3 py-2 text-center">3</td>
+                            <td class="pl-20 py-2 ">Daniel Ade</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-2 py-1 rounded sm:w-[100px] text-left sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-l">60</button>
+                            </td>
+                            <td class="px-3 py-2 text-right">100</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-5 text-left py-1 rounded sm:w-[240px] sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-l">Fair</button>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td class="px-3 py-2 text-center">4</td>
+                            <td class="pl-20 py-2">Chioma Nnaji</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-2 text-left  py-1 rounded sm:w-[100px] sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-l">40</button>
+                            </td>
+                            <td class="px-3 py-2 text-right">100</td>
+                            <td class="px-3 py-2 text-center">
+                                <button class="border border-gray-900 px-5 text-left py-1 rounded sm:w-[240px] sm:h-[50px] sm:mt-2 mb-2 sm:rounded-[10px] text-l">You can do better</button>
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+          </div>
+          <div class="flex">
+            <button id="addTeacherBtn" class="px-4 sm:px-6 py-3 rounded-[15px] text-xl text-center bg-blue-900 text-white hover:bg-blue-800 ml-auto mt-10">Save Grades</button>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="../..//js/pages/teacher.js"></script>
+    <script type="module">
+      import * as lucide from "https://cdn.jsdelivr.net/npm/lucide@latest/dist/lucide.esm.js";
+      lucide.createIcons();
+
+      const menuBtn = document.getElementById("menuBtn");
+      const sidebar = document.getElementById("sidebar");
+
+      menuBtn.addEventListener("click", () => {
+        sidebar.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
